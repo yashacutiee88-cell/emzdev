@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+venv/
+.venv/
+env/
+
+# Dependencies
+_internal/
+
+# Temporary/runtime files
+debug_match/
+toAttack.png
+screenshot.png
+*.log
+loot_check.png
+state_check.png
+wall_check.png
+wall_check2.png
+collector_check.png
+donate_check.png
+donate_screen.png
+cg_check.png
+cg_status.png
+cg_select.png
+cg_validate.png
+cc_check.png
+cc_raid.png
+cc_attacks.png
+cc_deploy.png
+cc_return.png
+train_check.png
+train_use.png
+train_remove.png
+army_ready.png
+account_switch.png
+conn_lost.png
+another_dev.png
+client_err.png
+popup_check.png
+attack_btn.png
+
+# Config (user-specific)
+config.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
